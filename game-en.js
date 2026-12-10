@@ -134,7 +134,7 @@ function storyCard(story) {
 function renderHome() {
   app.innerHTML = `<section class="hero">
     <p class="eyebrow">Story puzzles</p>
-    <h1>Journeys in Pieces</h1>
+    <h1>Memory Journal</h1>
     <p class="intro">Choose a story and discover the little things left along the way. Pick up a memory and piece its picture together. Pause whenever you like.</p>
     <a class="button primary" href="filter-en.html">Find a story</a>
   </section>
